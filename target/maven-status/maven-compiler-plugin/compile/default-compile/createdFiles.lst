@@ -1,0 +1,7 @@
+Logica_Negocio\Llanta.class
+Logica_Negocio\Motor.class
+Logica_Negocio\Ala.class
+Logica_Negocio\Fuselaje.class
+Logica_Cliente\Main.class
+Logica_Negocio\Avion.class
+Helpers\HelperImpresion.class
